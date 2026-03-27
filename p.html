@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Library Catalog</h1>
+    <input type="text" id="searchBar" placeholder="Search books...">
+    <select id="filterGenre">
+      <option value="">All Genres</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Non-Fiction">Non-Fiction</option>
+      <option value="Science">Science</option>
+      <option value="History">History</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="bookCatalog" class="catalog"></section>
+  </main>
+
+  <aside>
+    <h2>⭐ Favorites</h2>
+    <ul id="favoritesList"></ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
